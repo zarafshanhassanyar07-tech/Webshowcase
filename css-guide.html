@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 02: Complete CSS Guide</title>
+  <style>
+    :root {
+      --primary: #264de4;
+      --primary-dark: #1b3092;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --link: #2563eb;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #94a3b8;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .profile-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .profile-tag {
+      align-self: flex-start;
+      background: #eff6ff;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid #bfdbfe;
+      margin-bottom: 0.8rem;
+    }
+
+    .profile-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.4rem;
+      color: #1e293b;
+    }
+
+    .profile-card p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .section-block {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    /* Native HTML5 Accordion Styles (<details> and <summary>) */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #f8fafc;
+      overflow: hidden;
+      transition: background 0.2s ease;
+    }
+
+    details[open] {
+      background: white;
+    }
+
+    summary {
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #334155;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    summary:hover {
+      background: #f1f5f9;
+    }
+
+    summary::after {
+      content: "▼";
+      font-size: 0.8rem;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      background: white;
+    }
+
+    .accordion-body ul {
+      margin: 0 0 15px 0;
+      padding-left: 20px;
+    }
+
+    .accordion-body li {
+      margin-bottom: 6px;
+    }
+
+    .resource-box {
+      margin-top: 15px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .resource-box h5 {
+      margin: 0 0 6px 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .resource-link {
+      display: inline-block;
+      margin-right: 15px;
+      color: var(--link);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .resource-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>CSS3 Learning Guide</h1>
+    <p>Comprehensive step-by-step path to master CSS styling, layouts, and responsive design</p>
+  </header>
+
+  <main>
+    <div class="grid-3">
+      <div class="profile-card profile-card-top">
+        <div>
+          <span class="profile-tag">Phase 02</span>
+          <h3>CSS Foundations</h3>
+          <p>
+            Master styling, flexbox, CSS grid, responsive layout design, animations, and modern CSS variables.
+          </p>
+        </div>
+        <a href="#syllabus" class="profile-link">
+          Explore Syllabus &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Syllabus Container -->
+    <div class="section-block" id="syllabus">
+      <h2>CSS Lesson Plan</h2>
+      
+      <!-- Week 1 -->
+      <details>
+        <summary>Week 1: CSS Basics, Selectors & Cascade</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 1:</strong> Syntax, Linking Stylesheets (&lt;link&gt;), Inline vs External CSS</li>
+            <li><strong>Lesson 2:</strong> Basic Selectors (element, class, ID, universal)</li>
+            <li><strong>Lesson 3:</strong> Specificity, Cascade, and Inheritance (!important rule)</li>
+            <li><strong>Lesson 4:</strong> Colors, Typography, Font Families, and Web Fonts</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps" target="_blank">🔗 MDN CSS First Steps &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/css/css_intro.asp" target="_blank">🔗 W3Schools CSS Intro &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 2 -->
+      <details>
+        <summary>Week 2: The Box Model & Sizing</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 5:</strong> Box Model Core (content, padding, border, margin)</li>
+            <li><strong>Lesson 6:</strong> Box Sizing Property (content-box vs border-box)</li>
+            <li><strong>Lesson 7:</strong> Sizing Units (px, rem, em, %, vw, vh)</li>
+            <li><strong>Lesson 8:</strong> Display Property (block, inline, inline-block, none)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model" target="_blank">🔗 MDN The Box Model &rarr;</a>
+            <a class="resource-link" href="https://css-tricks.com/the-css-box-model/" target="_blank">🔗 CSS-Tricks Box Model Guide &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 3 -->
+      <details>
+        <summary>Week 3: Flexbox Layout System</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 9:</strong> Flex Container Setup (display: flex, flex-direction, flex-wrap)</li>
+            <li><strong>Lesson 10:</strong> Alignment (justify-content, align-items, align-content)</li>
+            <li><strong>Lesson 11:</strong> Flex Item Properties (flex-grow, flex-shrink, flex-basis)</li>
+            <li><strong>Lesson 12:</strong> Building Navigation Bars and Cards with Flexbox</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/" target="_blank">🔗 CSS-Tricks Complete Flexbox Guide &rarr;</a>
+            <a class="resource-link" href="https://flexboxfroggy.com/" target="_blank">🔗 Flexbox Froggy Interactive Game &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 4 -->
+      <details>
+        <summary>Week 4: CSS Grid Layout</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 13:</strong> Grid Container Basics (grid-template-columns, grid-template-rows)</li>
+            <li><strong>Lesson 14:</strong> Fractional Unit (fr), repeat(), and minmax() functions</li>
+            <li><strong>Lesson 15:</strong> Grid Placement (grid-column, grid-row, grid-area)</li>
+            <li><strong>Lesson 16:</strong> Combining Flexbox and Grid for Complex Web Layouts</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://css-tricks.com/snippets/css/complete-guide-grid/" target="_blank">🔗 CSS-Tricks Complete Grid Guide &rarr;</a>
+            <a class="resource-link" href="https://cssgridgarden.com/" target="_blank">🔗 Grid Garden Interactive Game &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 5 -->
+      <details>
+        <summary>Week 5: Responsive Design & Media Queries</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 17:</strong> Mobile-First Design Concepts and Viewport Metatag</li>
+            <li><strong>Lesson 18:</strong> Media Queries (@media min-width / max-width)</li>
+            <li><strong>Lesson 19:</strong> Responsive Typography and Fluid Layouts</li>
+            <li><strong>Lesson 20:</strong> Responsive Images, Aspect Ratios, and Media Containers</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design" target="_blank">🔗 MDN Responsive Web Design &rarr;</a>
+            <a class="resource-link" href="https://web.dev/learn/design/" target="_blank">🔗 web.dev Responsive Design &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 6 -->
+      <details>
+        <summary>Week 6: Transitions, Animations & CSS Variables</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 21:</strong> Custom Properties / CSS Variables (--variable-name, var())</li>
+            <li><strong>Lesson 22:</strong> Pseudo-classes (:hover, :focus, :nth-child) & Pseudo-elements (:before, :after)</li>
+            <li><strong>Lesson 23:</strong> CSS Transitions (transition-property, duration, timing-function)</li>
+            <li><strong>Lesson 24:</strong> Keyframe Animations (@keyframes, animation)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties" target="_blank">🔗 MDN CSS Variables &rarr;</a>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations" target="_blank">🔗 MDN CSS Animations &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+</body>
+</html>

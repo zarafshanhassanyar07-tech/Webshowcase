@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Skill Bridge</title>
+    <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body style="margin: 0; padding: 0;">
+
+   
+    <header class="site-header" style="background-color: saddlebrown; border-bottom: 2px solid wheat; position: sticky; top: 0; z-index: 1000; height: 70px !important; min-height: 70px !important; max-height: 70px !important; display: flex !important; align-items: center !important; overflow: hidden !important; box-sizing: border-box !important;">
+        <nav class="navbar" style="max-width: 1200px; width: 100%; margin: 0 auto; padding: 0 2rem !important; display: flex !important; justify-content: space-between !important; align-items: center !important; height: 100% !important; box-sizing: border-box !important;">
+            <div class="logo-container" style="display: flex !important; align-items: center !important; height: 100% !important;">
+                <a href="index.html" style="display: flex !important; align-items: center !important; gap: 12px; text-decoration: none; height: 100% !important;">
+                    <img src="download.jfif" alt="Skill Bridge Logo" style="width: 40px !important; height: 40px !important; border-radius: 50%; object-fit: cover; flex-shrink: 0;">
+                    <div style="display: flex !important; flex-direction: column !important; justify-content: center !important;">
+                        <h1 style="font-size: 1.3rem !important; color: #ffffff !important; margin: 0 !important; padding: 0 !important; line-height: 1 !important;">Skill Bridge</h1>
+                        <span style="color: wheat !important; font-size: 0.8rem !important; display: block !important; font-weight: 400; margin: 2px 0 0 0 !important; padding: 0 !important; line-height: 1 !important;">CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburgerToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinksMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="page-banner" style="background-color: oldlace; padding: 2.5rem 1.5rem; text-align: center; border-bottom: 1px solid gainsboro; margin-top: 0 !important;">
+        <div class="container text-center" style="max-width: 1100px; margin: 0 auto; padding: 0;">
+            <h1 style="color: saddlebrown; font-size: 2.5rem; margin-top: 0 !important; margin-bottom: 0.5rem; line-height: 1.2;">Our Core Services</h1>
+            <p style="color: dimgray; font-size: 1rem; margin-bottom: 0 !important;">Tailored academic support and resources for first-year Computer Science students.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="grid-3">
+            
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Peer Mentorship" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Peer Mentorship</h3>
+                    <p>Connect with fellow undergraduate students for study sessions, code reviews, and group learning projects.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Peer Mentorship', 'Our Peer Mentorship program pairs first-year Computer Science students with senior undergraduates who have excelled in introductory CS coursework.<br><br><b>Key Highlights:</b><br>• One-on-One Debugging Assistance: Get structured guidance on locating logic errors and applying proper debugging tools.<br>• Code Review Sessions: Receive constructive feedback on formatting, optimization, and adhering to university submission standards.<br>• Academic & Career Guidance: Gain valuable insights on course selection, managing academic workload, and preparing for summer internships.<br><br><b>Interactive Platforms & Practice Quizzes:</b><br>• <a href=\'https://adplist.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>ADPList Mentorship Community</a><br>• <a href=\'https://www.pramp.com\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Pramp - Interactive Peer Mock Interviews & Live Coding</a><br>• <a href=\'https://exercism.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Exercism - Code Practice & Peer Code Reviews</a>')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Learning Paths" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Curated Learning Paths</h3>
+                    <p>Step-by-step documentation and tutorials on HTML, CSS, JavaScript, and core algorithms tailored for beginners.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Curated Learning Paths', 'These structured, self-paced learning paths are built specifically around the first-year Computer Science curriculum to bridge classroom theory and practical coding skills.<br><br><b>What You Will Learn:</b><br>• Web Foundations: Sequential modules covering HTML5 semantics, modern CSS Flexbox/Grid layouts, and pure JavaScript DOM manipulation.<br>• Problem Solving: Step-by-step guides breaking down foundational algorithms, sorting logic, and basic data structures.<br>• Hands-On Projects: Build real-world portfolio items including dynamic web forms, responsive web pages, and interactive utility applications.<br><br><b>Interactive Documentation & Quizzes:</b><br>• <a href=\'https://developer.mozilla.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>MDN Web Docs Documentation</a><br>• <a href=\'https://www.w3schools.com/quiztest/default.asp\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>W3Schools Interactive HTML/CSS/JS Quizzes</a><br>• <a href=\'https://javascript.info\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>JavaScript.info - Lessons & Interactive Exercises</a>')">Learn More</button>
+                </div>
+            </div>
+
+        
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Faculty Guidelines" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Faculty Guidelines</h3>
+                    <p>Course resources and assignment rubrics recommended directly by our university course instructors.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Faculty Guidelines', 'Access official academic documentation, course rubrics, and coding standards endorsed directly by faculty members (including course instructors Fahim Faysial, Tahir Abrar, and Adib).<br><br><b>What is Included:</b><br>• Assignment Rubrics: Transparent criteria covering code readability, semantic HTML compliance, and modular script structuring.<br>• Submission Standards: Guidelines on file naming conventions, directory structures, and git workflow expectations.<br>• Recommended Reading: Curated lists of textbooks, W3C specification sheets, and academic papers to supplement lecture materials.<br><br><b>Official Web Standards & Self-Assessment:</b><br>• <a href=\'https://www.w3.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>W3C Official Web Standards</a><br>• <a href=\'https://validator.w3.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>W3C Markup Validation Service</a><br>• <a href=\'https://quizlet.com/subject/web-development/\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Quizlet - CS Faculty Terminology Flashcards</a>')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Coding Workshops" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Coding Workshops</h3>
+                    <p>Interactive weekend workshops focusing on vanilla JavaScript, CSS grids, and foundational backend concepts.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Coding Workshops', 'Participate in hands-on, instructor-led workshops designed to translate abstract computer science concepts into functional software builds.<br><br><b>Workshop Topics:</b><br>• Modern Layout Mastery: Deep dive into responsive web design, media queries, and dynamic CSS styling without external frameworks.<br>• JavaScript Deep Dives: Interactive sessions covering asynchronous JavaScript, API fetch operations, ES6+ features, and client-side storage.<br>• Live Coding Sessions: Build complete, production-ready web interfaces during 2-hour guided weekend bootcamps.<br><br><b>Live Playgrounds & Coding Challenges:</b><br>• <a href=\'https://freecodecamp.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>freeCodeCamp Interactive Coding Curriculum</a><br>• <a href=\'https://codepen.io\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>CodePen - Live HTML/CSS/JS Playground</a><br>• <a href=\'https://www.frontendmentor.io\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Frontend Mentor - Hands-On Layout Challenges</a>')">Learn More</button>
+                </div>
+            </div>
+
+            
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Study Groups" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Study Groups</h3>
+                    <p>Organized academic circles for tackling complex algorithms, data structures, and upcoming midterms.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Study Groups', 'Join collaborative study circles designed to strengthen peer-to-peer learning and improve exam preparation in a focused environment.<br><br><b>Program Features:</b><br>• Course-Specific Circles: Form small groups aligned with specific first-year CS subjects like Discrete Mathematics, Web Development, and Algorithms.<br>• Exam Preparation: Solve previous exam problems, review past lecture notes, and participate in peer mock quizzes prior to midterms.<br>• Shared Knowledge Base: Access community-maintained lecture summaries, cheat sheets, and algorithm visualization diagrams.<br><br><b>Interactive Problem Solving & Quizzes:</b><br>• <a href=\'https://geeksforgeeks.org\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>GeeksforGeeks CS Tutorials & Quizzes</a><br>• <a href=\'https://leetcode.com\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>LeetCode - Algorithm Practice & Quizzes</a><br>• <a href=\'https://visualgo.net\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>VisuAlgo - Interactive Algorithm Visualizations</a>')">Learn More</button>
+                </div>
+            </div>
+
+        
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Project Portfolio" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Project Portfolio</h3>
+                    <p>Showcase your academic coding projects to peers and faculty on the official Skill Bridge digital gallery.</p>
+                    <button class="learn-more-btn" onclick="openDetails('Project Portfolio', 'Display your coursework and personal programming projects on the official Skill Bridge student showcase directory.<br><br><b>Key Benefits:</b><br>• Digital Showcase: Publish dynamic web applications, layout exercises, and script modules to build an online developer presence early in your degree.<br>• Peer & Faculty Feedback: Receive actionable critiques on performance, user interface design, and clean code principles.<br>• Group Collaboration: Discover projects created by fellow students, fork public code repositories, and contribute to student-led software teams.<br><br><b>Hosting Platforms & Project Showcases:</b><br>• <a href=\'https://github.com\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>GitHub Public Repositories</a><br>• <a href=\'https://netlify.com\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Netlify - One-Click Site Hosting</a><br>• <a href=\'https://hashnode.com\' target=\'_blank\' style=\'color: saddlebrown; font-weight: bold; text-decoration: underline;\'>Hashnode - Developer Project Blogging</a>')">Learn More</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MODAL UPDATED BELOW WITH INLINE STYLES FOR WIDTH & HEIGHT -->
+    <div id="detailsModal" class="modal-overlay">
+        <div class="modal-content" style="width: 90% !important; max-width: 850px !important; max-height: 65vh !important; overflow-y: auto !important; padding: 2rem !important; box-sizing: border-box !important;">
+            <span class="close-btn" onclick="closeDetails()">&times;</span>
+            <h3 id="modalTitle">Service Title</h3>
+            <p id="modalDescription" class="details-text" style="line-height: 1.6; text-align: left; margin-top: 15px;"></p>
+        </div>
+    </div>
+
+    <section class="container text-center mb-section">
+        <div class="card card-beige cta-card">
+            <h2>Ready to Enhance Your Skills?</h2>
+            <p class="cta-text">Join the Skill Bridge community today and take control of your academic journey.</p>
+            <a href="contact.html" class="btn-main">Join Now</a>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+             <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="footer-col">
+                <h4>Page Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Course Details</h4>
+                <p>Course: Web Development</p>
+                <p>Academic Level: UG-1</p>
+                <p>Submitted to CS Department</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+             <p>&copy; Skill Bridge Project | Built by <a href="developers.html" style="color: inherit; text-decoration: underline;">Off by One</a> group.</p>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn">↑ Top</button>
+
+    <script src="script.js"></script>
+    
+    <script>
+        const modal = document.getElementById('detailsModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDescription = document.getElementById('modalDescription');
+
+        function openDetails(title, description) {
+            if (modal && modalTitle && modalDescription) {
+                modalTitle.innerText = title;
+                modalDescription.innerHTML = description;
+                modal.style.display = 'flex';
+            }
+        }
+
+        function closeDetails() {
+            if (modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeDetails();
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Skill Bridge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <style>
+
+  .logo-container a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+
+  
+  .logo-container img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+</style>
+
+<header class="site-header">
+    <nav class="navbar">
+        <div class="logo-container">
+            <a href="index.html">
+                <img src="download.jfif" alt="Skill Bridge Logo">
+                <div>
+                    <h1>Skill Bridge</h1>
+                    <span>CS Academic Portal</span>
+                </div>
+            </a>
+        </div>
+        <div class="hamburger" id="hamburgerToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinksMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <section class="page-banner">
+        <h1>About The Skill Bridge Project</h1>
+       <p style="font-size: 20px;">Learn about our vision, student development team, and course supervisors.</p>
+    </section>
+
+    <main class="container">
+        <section style="margin-bottom: 3.5rem;">
+            <div class="section-title">
+                <h2>Project Overview</h2>
+            </div>
+            <div class="grid-2" style="align-items: center;">
+                <div class="card card-beige" style="padding: 2rem; line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">Skill Bridge was conceived as an end-of-semester assignment for our Web Development course during our first year in Computer Science. The goal of the project is to build an intuitive academic hub where students can bridge the gap between classroom theory and practical software development.</p>
+                    <p>In accordance with our assignment guidelines, the entire website has been written using pure HTML, custom CSS, and hand-crafted JavaScript, without relying on external libraries or frameworks like Bootstrap or jQuery.</p>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="Campus library study area" style="width: 100%; border-radius: 6px; box-shadow: var(--shadow-soft);">
+                </div>
+            </div>
+        </section>
+
+    <section class="container section-no-pt" style="margin-top: 50px;">
+    <div class="section-title">
+        <h2>Course Overview</h2>
+        <p style="font-size: 18px; color: var(--text-muted);">Core concepts and practical application covered in our Web Development lessons.</p>
+    </div> 
+    
+    <div class="grid-3">
+        <div class="card card-beige">
+            <span class="profile-tag">Module 01</span>
+            <h3>Frontend Architecture</h3>
+            <p>Mastering modern HTML5 structure, semantic tagging, CSS Flexbox, Grid layouts, and clean UI responsive design standards.</p>
+        </div>
+
+        <div class="card card-beige">
+            <span class="profile-tag">Module 02</span>
+            <h3>JavaScript & Logic</h3>
+            <p>Hands-on implementation of core programming logic, vanilla JavaScript functions, dynamic DOM manipulation, and event handling.</p>
+        </div>
+
+        <div class="card card-beige">
+            <span class="profile-tag">Module 03</span>
+            <h3>Web Projects & Standards</h3>
+            <p>Combining design and code best practices to build, debug, and deliver structured, modern web applications.</p>
+        </div>
+    </div>
+</section>
+     
+
+        
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+              <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="footer-col">
+                <h4>Page Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Course Details</h4>
+                <p>Course: Web Development</p>
+                <p>Academic Level: UG-1</p>
+                <p>Submitted to CS Department</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+             <p>&copy; Skill Bridge Project | Built by <a href="developers.html" style="color: inherit; text-decoration: underline;">Off by One</a> group.</p>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn">↑ Top</button>
+    <script src="script.js"></script>
+</body>
+</html>

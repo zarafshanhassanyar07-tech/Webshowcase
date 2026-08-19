@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 01: Complete HTML5 Guide</title>
+  <style>
+    :root {
+      --primary: #e34f26;
+      --primary-dark: #c73e17;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --link: #2563eb;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #94a3b8;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .profile-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .profile-tag {
+      align-self: flex-start;
+      background: #fef2f2;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid #fecaca;
+      margin-bottom: 0.8rem;
+    }
+
+    .profile-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.4rem;
+      color: #1e293b;
+    }
+
+    .profile-card p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .section-block {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    /* Native HTML5 Accordion Styles (<details> and <summary>) */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #f8fafc;
+      overflow: hidden;
+      transition: background 0.2s ease;
+    }
+
+    details[open] {
+      background: white;
+    }
+
+    summary {
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #334155;
+      cursor: pointer;
+      list-style: none; /* Hide default arrow */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    summary:hover {
+      background: #f1f5f9;
+    }
+
+    /* Custom Dropdown Arrow */
+    summary::after {
+      content: "▼";
+      font-size: 0.8rem;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      background: white;
+    }
+
+    .accordion-body ul {
+      margin: 0 0 15px 0;
+      padding-left: 20px;
+    }
+
+    .accordion-body li {
+      margin-bottom: 6px;
+    }
+
+    .resource-box {
+      margin-top: 15px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .resource-box h5 {
+      margin: 0 0 6px 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .resource-link {
+      display: inline-block;
+      margin-right: 15px;
+      color: var(--link);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .resource-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5 Learning Guide</h1>
+    <p>Comprehensive step-by-step path to master HTML structure and semantics</p>
+  </header>
+
+  <main>
+    <div class="grid-3">
+      <div class="profile-card profile-card-top">
+        <div>
+          <span class="profile-tag">Phase 01</span>
+          <h3>HTML5 Foundations</h3>
+          <p>
+            Learn modern HTML5 document structure, semantic markup, web accessibility basics, forms, and multimedia integration.
+          </p>
+        </div>
+        <a href="#syllabus" class="profile-link">
+          Explore Syllabus &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Syllabus Container -->
+    <div class="section-block" id="syllabus">
+      <h2>HTML Lesson Plan</h2>
+      
+      <!-- Week 1 -->
+      <details>
+        <summary>Week 1: Document Structure & Syntax</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 1:</strong> Document Skeleton (&lt;!DOCTYPE html&gt;, &lt;html&gt;, &lt;head&gt;, &lt;body&gt;)</li>
+            <li><strong>Lesson 2:</strong> Head elements, title, metadata (&lt;meta charset="UTF-8"&gt;)</li>
+            <li><strong>Lesson 3:</strong> Text elements (&lt;h1&gt;–&lt;h6&gt;, &lt;p&gt;, &lt;strong&gt;, &lt;em&gt;, &lt;mark&gt;)</li>
+            <li><strong>Lesson 4:</strong> Lists (&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;, &lt;dl&gt;)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML" target="_blank">🔗 MDN HTML Intro &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/html/html_basic.asp" target="_blank">🔗 W3Schools HTML Basics &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 2 -->
+      <details>
+        <summary>Week 2: Navigation & Hyperlinks</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 5:</strong> Anchor links (&lt;a&gt;), href, and target="_blank"</li>
+            <li><strong>Lesson 6:</strong> Relative vs. absolute file paths</li>
+            <li><strong>Lesson 7:</strong> Page jump links using element IDs (href="#syllabus")</li>
+            <li><strong>Lesson 8:</strong> Creating site navigation bars using &lt;nav&gt;</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks" target="_blank">🔗 MDN Hyperlinks Guide &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/html/html_links.asp" target="_blank">🔗 W3Schools Links &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 3 -->
+      <details>
+        <summary>Week 3: Semantic Markup & Page Layout</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 9:</strong> Semantic containers (&lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt;, &lt;footer&gt;)</li>
+            <li><strong>Lesson 10:</strong> Sidebars and extra content (&lt;aside&gt;, &lt;figure&gt;, &lt;figcaption&gt;)</li>
+            <li><strong>Lesson 11:</strong> Document outline hierarchy and heading structure</li>
+            <li><strong>Lesson 12:</strong> Open Graph tags and meta descriptions for SEO</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Glossary/Semantics#semantics_in_html" target="_blank">🔗 MDN Semantics Guide &rarr;</a>
+            <a class="resource-link" href="https://web.dev/learn/html/semantic-html/" target="_blank">🔗 web.dev Semantic HTML &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 4 -->
+      <details>
+        <summary>Week 4: Media Elements & Embeds</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 13:</strong> Responsive images (&lt;img&gt;, alt, srcset, &lt;picture&gt;)</li>
+            <li><strong>Lesson 14:</strong> Video and audio embedding (&lt;video&gt;, &lt;audio&gt;, &lt;track&gt;)</li>
+            <li><strong>Lesson 15:</strong> Inline frames (&lt;iframe&gt;) and third-party embeds</li>
+            <li><strong>Lesson 16:</strong> Scalable Vector Graphics (&lt;svg&gt;)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Images_in_HTML" target="_blank">🔗 MDN Multimedia &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/html/html_media.asp" target="_blank">🔗 W3Schools HTML Media &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 5 -->
+      <details>
+        <summary>Week 5: Forms & User Input Validation</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 17:</strong> Form containers (&lt;form&gt;) and submit methods</li>
+            <li><strong>Lesson 18:</strong> Input types (text, email, password, checkbox, radio, file)</li>
+            <li><strong>Lesson 19:</strong> Labels, dropdowns (&lt;select&gt;), and textareas</li>
+            <li><strong>Lesson 20:</strong> Native HTML validation (required, minlength, pattern)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/Forms" target="_blank">🔗 MDN Forms Guide &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/html/html_forms.asp" target="_blank">🔗 W3Schools Forms &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 6 -->
+      <details>
+        <summary>Week 6: Accessibility, Tables & Web Standards</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 21:</strong> Data tables (&lt;table&gt;, &lt;thead&gt;, &lt;tbody&gt;, &lt;tr&gt;, &lt;th&gt;, &lt;td&gt;)</li>
+            <li><strong>Lesson 22:</strong> Web Accessibility (a11y) basics and ARIA attributes</li>
+            <li><strong>Lesson 23:</strong> HTML5 custom data attributes (data-*)</li>
+            <li><strong>Lesson 24:</strong> Markup validation via W3C standards</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://webaim.org/intro/" target="_blank">🔗 WebAIM Accessibility Intro &rarr;</a>
+            <a class="resource-link" href="https://validator.w3.org/" target="_blank">🔗 W3C Code Validator &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+</body>
+</html>

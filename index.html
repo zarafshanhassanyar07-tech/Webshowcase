@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Bridge</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            width: 90%;
+            max-width: 700px;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: 30px;
+            border-radius: 12px;
+            position: relative;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+        }
+
+        .close-btn:hover {
+            color: #ff0000;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburgerToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinksMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+            
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Bridging Academic Learning and Practical Career Growth</h2>
+            <p>Skill Bridge is an undergraduate Computer Science student initiative designed to empower university learners through peer support, structured resources, and practical workshops.</p>
+            <a href="services.html" class="btn-main">Explore Services</a>
+            <a href="contact.html" class="btn-secondary">Get in Touch</a>
+        </div>
+    </section>
+<br><br><br><br>
+    <section class="container">
+        <div class="section-title">
+            <h2>About Skill Bridge</h2>
+            <p>Built by UG-1 Computer Science students to foster academic growth and skill development.</p>
+        </div>
+        <div class="grid-2">
+            <div>
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="Students studying together" class="about-img">
+            </div>
+            <div class="about-cards-col">
+                <div class="card card-beige">
+                    <h3>Our Academic Mission</h3>
+                    <p>Skill Bridge was conceptualized as part of our Web Development course coursework. Our objective is to create an accessible platform where students can find curated guidance, project collaboration opportunities, and essential technical training beyond standard classroom lectures.</p>
+                </div>
+                <div class="card card-beige">
+                    <h3>Why We Started</h3>
+                    <p>First-year university students frequently face gaps between theoretical computer science concepts and practical implementation. Skill Bridge offers peer-led mentorship, coding study groups, and guidance curated under faculty mentorship.</p>
+                </div>
+            </div>
+        </div>
+    </section> <br><br><br><br><br>
+
+    
+    <section class="container section-no-pt">
+        <div class="section-title">
+            <h2>Platform Features</h2>
+        </div>
+        <div class="grid-3">
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Peer Mentorship" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Peer Mentorship</h3>
+                    <p>Connect with fellow undergraduate students for study sessions, code reviews, and group learning projects.</p>
+                    <button class="learn-more-btn" onclick="openDetails('mentorship')">Learn More</button>
+                </div>
+            </div>
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Learning Paths" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Curated Learning Paths</h3>
+                    <p>Step-by-step documentation and tutorials on HTML, CSS, JavaScript, and core algorithms tailored for beginners.</p>
+                    <button class="learn-more-btn" onclick="openDetails('learning')">Learn More</button>
+                </div>
+            </div>
+            <div class="card feature-card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Faculty Guidelines" class="feature-card-img">
+                <div class="feature-card-body">
+                    <h3>Faculty Guidelines</h3>
+                    <p>Course resources and assignment rubrics recommended directly by our university course instructors.</p>
+                    <button class="learn-more-btn" onclick="openDetails('faculty')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+<br><br>
+    
+    <div id="detailsModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeDetails()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <br>
+
+    <section class="stats-section" style="margin-top: 50px;">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>3</h3>
+                <p>Student Developers</p>
+            </div>
+            <div class="stat-item">
+                <h3>2</h3>
+                <p>Faculty Advisors</p>
+            </div>
+            <div class="stat-item">
+                <h3>5</h3>
+                <p>Core Modules</p>
+            </div>
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Vanilla Code Submission</p>
+            </div>
+        </div>
+    </section>  <br><br><br><br>
+
+ <section class="container section-no-pt" style="margin-top: 50px;">
+    <div class="section-title">
+        <h2>Learning Path</h2>
+        <p>A step-by-step roadmap designed to take you from web development basics to advanced implementation.</p>
+        <br>
+   <div class="grid-3">
+  <div class="profile-card profile-card-top">
+    <span class="profile-tag">Phase 01</span>
+    <h3>HTML5 Foundations</h3>
+    <p>
+      Learn modern HTML5 document structure, semantic markup, web accessibility basics, forms, and multimedia integration.
+    </p>
+    <a href="./guide.html" class="profile-link" onclick="window.location.href='./guide.html'">
+      Explore More &rarr;
+    </a>
+  </div>
+</div><br><br>
+
+       <div class="profile-card profile-card-top">
+  <div>
+    <span class="profile-tag">Phase 02</span>
+    <h3>CSS Foundations</h3>
+    <p>Master styling, flexbox, CSS grid, responsive layout design, animations, and modern CSS variables.</p>
+  </div>
+  <a href="./css-guide.html" class="profile-link">
+    Explore Syllabus &rarr;
+  </a>
+</div> <br><br>
+<div class="profile-card profile-card-top">
+  <div>
+    <span class="profile-tag">Phase 03</span>
+    <h3>JavaScript Core</h3>
+    <p>Understand variables, functions, DOM manipulation, event listeners, fetch API, and asynchronous workflows.</p>
+  </div>
+  <a href="./js-guide.html" class="profile-link">
+    Explore Syllabus &rarr;
+  </a>
+</div>
+    </div>
+</section>
+<br><br><br><br><br>
+
+    <section class="container section-no-pt text-center">
+        <div class="card card-beige cta-card">
+            <h2>Have Questions About Skill Bridge?</h2>
+            <p class="cta-text">Feel free to reach out to our team regarding project details, assignment feedback, or peer participation.</p>
+            <a href="contact.html" class="btn-main">Contact Our Team</a>
+        </div>
+    </section> <br><br><br><br><br>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="footer-col">
+                <h4>Page Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Course Details</h4>
+                <p>Course: Web Development</p>
+                <p>Academic Level: UG-1</p>
+                <p>Submitted to CS Department</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; Skill Bridge Project | Built by <a href="developers.html" style="color: inherit; text-decoration: underline;">Off by One</a> group.</p>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn">↑ Top</button>
+
+    <script src="script.js"></script>
+    <script>
+        const modal = document.getElementById('detailsModal');
+        const modalBody = document.getElementById('modalBody');
+
+        const featureContent = {
+            mentorship: `
+                <h2 style="color: #111; margin-bottom: 10px;">Peer Mentorship & Student Collaboration</h2>
+                <p style="font-size: 1.05em; line-height: 1.6; color: #444;">
+                    Our <strong>Peer Mentorship Program</strong> connects UG-1 Computer Science students directly with upperclassmen who have excelled in web development and core CS coursework.
+                </p>
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Mentorship Session" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin: 15px 0;">
+                
+                <h3 style="margin-top: 20px;">What You Get in Mentorship:</h3>
+                <ul style="line-height: 1.8; margin-bottom: 20px; padding-left: 20px;">
+                    <li><strong>1-on-1 Code Reviews:</strong> Get direct feedback on your HTML structure, CSS layout techniques, and JavaScript logic flow.</li>
+                    <li><strong>Collaborative Debugging:</strong> Learn essential debugging tools (Chrome DevTools, VS Code debugger) with step-by-step guidance.</li>
+                    <li><strong>Git & GitHub Workflows:</strong> Learn how to handle pull requests, branch management, and team collaboration for group assignments.</li>
+                </ul>
+
+                <h3>Recommended Video Resources:</h3>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0056b3; margin-top: 10px;">
+                    <p style="margin-bottom: 8px;">🎥 <a href="https://www.youtube.com/watch?v=zOjov-2OZ0E" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: How Peer Mentorship Accelerates CS Learning</a></p>
+                    <p style="margin-bottom: 0;">🎬 <a href="https://www.youtube.com/watch?v=RBSGKlAvoiM" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: Code Review & Git Collaboration Guide</a></p>
+                </div>
+            `,
+            learning: `
+                <h2 style="color: #111; margin-bottom: 10px;">Curated Learning Paths for CS Beginners</h2>
+                <p style="font-size: 1.05em; line-height: 1.6; color: #444;">
+                    Designed specifically for first-year undergraduates, our learning paths bridge the gap between classroom lecture theory and real-world project creation.
+                </p>
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="Web Development Coding" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin: 15px 0;">
+                
+                <h3 style="margin-top: 20px;">Structured Learning Curriculum:</h3>
+                <ul style="line-height: 1.8; margin-bottom: 20px; padding-left: 20px;">
+                    <li><strong>Module 1: Modern HTML5 & Accessibility:</strong> Semantic tags, forms, tables, and document hierarchy.</li>
+                    <li><strong>Module 2: Responsive CSS3:</strong> Flexbox layouts, CSS Grid systems, mobile-first design media queries.</li>
+                    <li><strong>Module 3: Vanilla JavaScript:</strong> DOM manipulation, event handling, asynchronous fetch APIs, and dynamic UI updates.</li>
+                </ul>
+
+                <h3>Recommended Video Tutorials:</h3>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0056b3; margin-top: 10px;">
+                    <p style="margin-bottom: 8px;">🎥 <a href="https://www.youtube.com/watch?v=hdI2bqOjy3c" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: Web Development Roadmap for Beginners</a></p>
+                    <p style="margin-bottom: 0;">🎬 <a href="https://www.youtube.com/watch?v=W6NZfCO5SIk" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: Full JavaScript Fundamentals Course</a></p>
+                </div>
+            `,
+            faculty: `
+                <h2 style="color: #111; margin-bottom: 10px;">Official Academic & Faculty Guidelines</h2>
+                <p style="font-size: 1.05em; line-height: 1.6; color: #444;">
+                    Ensure your coursework meets department standards by reviewing approved coding conventions, project rubrics, and academic policies.
+                </p>
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="Academic Guidelines" style="width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin: 15px 0;">
+                
+                <h3 style="margin-top: 20px;">Key Submission Standards:</h3>
+                <ul style="line-height: 1.8; margin-bottom: 20px; padding-left: 20px;">
+                    <li><strong>Code Formatting:</strong> Maintain proper indentation, semantic HTML naming, and clear code comments.</li>
+                    <li><strong>Vanilla Code Policy:</strong> Projects for UG-1 courses must rely strictly on pure HTML, CSS, and Vanilla JavaScript without heavy external libraries.</li>
+                    <li><strong>Academic Integrity:</strong> All code submissions are evaluated for original authorship and proper documentation of external references.</li>
+                </ul>
+
+                <h3>Recommended Academic Video Guides:</h3>
+                <div style="background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #0056b3; margin-top: 10px;">
+                    <p style="margin-bottom: 8px;">🎥 <a href="https://www.youtube.com/watch?v=8aGhZQkoFbQ" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: Writing Clean Code & Following Best Practices</a></p>
+                    <p style="margin-bottom: 0;">🎬 <a href="https://www.youtube.com/watch?v=0pThnRneDjw" target="_blank" style="color: #0056b3; font-weight: bold; text-decoration: underline;">Watch: CS Assignment Submission Guidelines</a></p>
+                </div>
+            `
+        };
+
+        function openDetails(topic) {
+            if (featureContent[topic] && modalBody && modal) {
+                modalBody.innerHTML = featureContent[topic];
+                modal.style.display = 'flex';
+            }
+        }
+
+        function closeDetails() {
+            if (modal) {
+                modal.style.display = 'none';
+            }
+        }
+
+        window.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeDetails();
+            }
+        });
+    </script>
+</body>
+</html>

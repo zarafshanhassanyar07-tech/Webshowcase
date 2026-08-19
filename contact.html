@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Skill Bridge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="hamburger" id="hamburgerToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinksMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Contact The Skill Bridge Team</h1>
+        <p>Send a message or inquiry directly to our undergraduate project group.</p>
+    </section>
+
+    <main class="container">
+        <div class="grid-2">
+            
+            <div>
+                <div class="section-title text-left">
+                    <h2>Get In Touch</h2>
+                    <p>Skill Bridge Project Information</p>
+                </div><br>
+                
+                <div class="card card-beige mb-3">
+                    <h3>Academic Department</h3>
+                    <p>Department of Computer Science</p>
+                    <p>Course: Web Development (UG-1)</p>
+                </div> <br>
+
+                <div class="card card-beige mb-3">
+                    <h3>Student Team</h3>
+                    <p>Developers: Zarafshan, Fatima, Horia</p>
+                    <p>Level: First-Year Undergraduate Students</p>
+                </div> <br>
+
+                <div class="card card-beige">
+                    <h3>Teaching Staff</h3>
+                    <p>Instructors: Fahim Faysial Sekib, Adib Ahmed Anik</p>
+                </div>
+            </div>
+
+            <div>
+                <div class="contact-form">
+                    <h3 class="form-title"></h3>
+
+                    <form id="skillBridgeForm" action="https://api.web3forms.com/submit" method="POST">
+                        
+                        <!-- Web3Forms Access Key -->
+                        <input type="hidden" name="access_key" value="1b975d32-8e0d-4021-865c-0dec1f61b59d">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="name" placeholder="e.g. Zarafshan Hassanyar" required>
+                            <div class="error-message" id="nameError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailAddress">University Email</label>
+                            <input type="email" id="emailAddress" name="email" placeholder="e.g. student@university.edu" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userMessage">Message / Feedback</label>
+                            <textarea id="userMessage" id="userMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            <div class="error-message" id="messageError"></div>
+                        </div>
+
+                        <button type="submit" class="btn-main btn-full">Send Message</button>
+
+                        <div id="formSuccessMessage" class="form-success"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+             <div class="logo-container">
+                <a href="index.html">
+                    <img src="download.jfif" alt="Skill Bridge Logo">
+                    <div>
+                        <h1>Skill Bridge</h1>
+                        <span>CS Academic Portal</span>
+                    </div>
+                </a>
+            </div>
+            <div class="footer-col">
+                <h4>Page Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Course Details</h4>
+                <p>Course: Web Development</p>
+                <p>Academic Level: UG-1</p>
+                <p>Submitted to CS Department</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+         <p>&copy; Skill Bridge Project | Built by <a href="developers.html" style="color: inherit; text-decoration: underline;">Off by One</a> group.</p>
+        </div>
+    </footer>
+
+    <button id="scrollTopBtn">↑ Top</button>
+    <script src="script.js"></script>
+</body>
+</html>

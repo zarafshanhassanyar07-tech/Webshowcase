@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phase 03: Complete JavaScript Guide</title>
+  <style>
+    :root {
+      --primary: #f7df1e;
+      --primary-dark: #d4be10;
+      --primary-text: #323330;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --link: #2563eb;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background-color: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 0.5rem 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      margin: 0;
+      color: #94a3b8;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .profile-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.8rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .profile-tag {
+      align-self: flex-start;
+      background: #fefce8;
+      color: #854d0e;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid #fef08a;
+      margin-bottom: 0.8rem;
+    }
+
+    .profile-card h3 {
+      margin: 0 0 0.5rem 0;
+      font-size: 1.4rem;
+      color: #1e293b;
+    }
+
+    .profile-card p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--link);
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .profile-link:hover {
+      text-decoration: underline;
+    }
+
+    .section-block {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 2rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    /* Native HTML5 Accordion Styles (<details> and <summary>) */
+    details {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      background: #f8fafc;
+      overflow: hidden;
+      transition: background 0.2s ease;
+    }
+
+    details[open] {
+      background: white;
+    }
+
+    summary {
+      padding: 16px 20px;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #334155;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    summary:hover {
+      background: #f1f5f9;
+    }
+
+    summary::after {
+      content: "▼";
+      font-size: 0.8rem;
+      transition: transform 0.2s ease;
+    }
+
+    details[open] summary::after {
+      transform: rotate(180deg);
+    }
+
+    .accordion-body {
+      padding: 20px;
+      border-top: 1px solid var(--border);
+      background: white;
+    }
+
+    .accordion-body ul {
+      margin: 0 0 15px 0;
+      padding-left: 20px;
+    }
+
+    .accordion-body li {
+      margin-bottom: 6px;
+    }
+
+    .resource-box {
+      margin-top: 15px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .resource-box h5 {
+      margin: 0 0 6px 0;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+
+    .resource-link {
+      display: inline-block;
+      margin-right: 15px;
+      color: var(--link);
+      font-weight: 600;
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .resource-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>JavaScript Learning Guide</h1>
+    <p>Comprehensive step-by-step path to master modern JavaScript from fundamentals to async APIs</p>
+  </header>
+
+  <main>
+    <div class="grid-3">
+      <div class="profile-card profile-card-top">
+        <div>
+          <span class="profile-tag">Phase 03</span>
+          <h3>JavaScript Core</h3>
+          <p>
+            Understand variables, functions, DOM manipulation, event listeners, fetch API, and asynchronous workflows.
+          </p>
+        </div>
+        <a href="#syllabus" class="profile-link">
+          Explore Syllabus &rarr;
+        </a>
+      </div>
+    </div>
+
+    <!-- Syllabus Container -->
+    <div class="section-block" id="syllabus">
+      <h2>JavaScript Lesson Plan</h2>
+      
+      <!-- Week 1 -->
+      <details>
+        <summary>Week 1: Fundamentals, Variables & Data Types</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 1:</strong> Introduction to JavaScript, Script Tag Execution, and Browser Console</li>
+            <li><strong>Lesson 2:</strong> Variables (var vs let vs const) and Scope Fundamentals</li>
+            <li><strong>Lesson 3:</strong> Primitive Data Types (String, Number, Boolean, Null, Undefined)</li>
+            <li><strong>Lesson 4:</strong> Basic Operators, Template Literals, and Type Coercion</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps" target="_blank">🔗 MDN JavaScript First Steps &rarr;</a>
+            <a class="resource-link" href="https://javascript.info/first-steps" target="_blank">🔗 JavaScript.info First Steps &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 2 -->
+      <details>
+        <summary>Week 2: Control Flow & Logic</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 5:</strong> Conditional Statements (if, else if, else, switch)</li>
+            <li><strong>Lesson 6:</strong> Comparison Operators, Logical Operators (&amp;&amp;, ||, !) and Ternary Operator</li>
+            <li><strong>Lesson 7:</strong> Loops (for, while, do...while)</li>
+            <li><strong>Lesson 8:</strong> Loop Control Statements (break, continue) and Truthy/Falsy values</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling" target="_blank">🔗 MDN Control Flow Guide &rarr;</a>
+            <a class="resource-link" href="https://www.w3schools.com/js/js_conditionals.asp" target="_blank">🔗 W3Schools Logic & Conditions &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 3 -->
+      <details>
+        <summary>Week 3: Functions & Scope</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 9:</strong> Function Declarations vs Expressions and Return Values</li>
+            <li><strong>Lesson 10:</strong> Arrow Functions, Default Parameters, and Rest Parameters</li>
+            <li><strong>Lesson 11:</strong> Global vs Local Scope, Lexical Environment, and Hoisting</li>
+            <li><strong>Lesson 12:</strong> Higher-Order Functions and Introductions to Closures</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions" target="_blank">🔗 MDN Functions Guide &rarr;</a>
+            <a class="resource-link" href="https://javascript.info/function-basics" target="_blank">🔗 JavaScript.info Functions &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 4 -->
+      <details>
+        <summary>Week 4: Arrays, Objects & ES6 Data Structures</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 13:</strong> Array Creation and Core Methods (push, pop, shift, unshift, slice, splice)</li>
+            <li><strong>Lesson 14:</strong> Array Iterators (forEach, map, filter, reduce, find)</li>
+            <li><strong>Lesson 15:</strong> JavaScript Objects, Properties, Methods, and `this` Keyword</li>
+            <li><strong>Lesson 16:</strong> Object Destructuring, Array Destructuring, and Spread Operator (...)</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/Arrays" target="_blank">🔗 MDN Array Guide &rarr;</a>
+            <a class="resource-link" href="https://javascript.info/object" target="_blank">🔗 JavaScript.info Objects &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 5 -->
+      <details>
+        <summary>Week 5: DOM Manipulation & Event Handling</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 17:</strong> Selecting DOM Elements (getElementById, querySelector, querySelectorAll)</li>
+            <li><strong>Lesson 18:</strong> Modifying Elements (textContent, innerHTML, style, classList)</li>
+            <li><strong>Lesson 19:</strong> Event Listeners (addEventListener, click, submit, input, keydown)</li>
+            <li><strong>Lesson 20:</strong> Creating, Appending, Removing DOM Nodes, and Event Bubbling</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Manipulating_documents" target="_blank">🔗 MDN DOM Manipulation &rarr;</a>
+            <a class="resource-link" href="https://javascript.info/document" target="_blank">🔗 JavaScript.info Document & Events &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Week 6 -->
+      <details>
+        <summary>Week 6: Asynchronous JS, Fetch API & JSON</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Lesson 21:</strong> Asynchronous Concepts, Event Loop, setTimeout, and setInterval</li>
+            <li><strong>Lesson 22:</strong> JavaScript Promises (.then(), .catch(), .finally())</li>
+            <li><strong>Lesson 23:</strong> Async / Await Syntax and Error Handling with try...catch</li>
+            <li><strong>Lesson 24:</strong> Fetch API, HTTP Methods (GET, POST), and Parsing JSON</li>
+          </ul>
+          <div class="resource-box">
+            <h5>External Resources:</h5>
+            <a class="resource-link" href="https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous" target="_blank">🔗 MDN Asynchronous JS &rarr;</a>
+            <a class="resource-link" href="https://javascript.info/async" target="_blank">🔗 JavaScript.info Promises & Async &rarr;</a>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </main>
+
+</body>
+</html>
